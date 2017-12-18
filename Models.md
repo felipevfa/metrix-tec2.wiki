@@ -50,7 +50,7 @@ addMeasure(Measure measure)
 
 ## MeasureDataset
 
-Creates a dataset with all the MeasureSuite(s) made and can print it into a .CSV file.
+Creates a dataset with all the MeasureSuite(s) made and can print it into a .CSV file. Creates the CSV file according to the DATASET_PATH variable.
 
 ### Variables: 
 ```java
