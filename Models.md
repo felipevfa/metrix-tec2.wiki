@@ -1,4 +1,4 @@
-Describing and explaining the model of the application
+Describing and explaining the model of the application.
 
 ## MetricSuite
 
