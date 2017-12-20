@@ -9,7 +9,7 @@
 
 **Metrix Packages**
 
-* [Metrix](https://github.com/felipevfa/metrix-tec2/wiki/Metrics)
+* [Metrix](https://github.com/felipevfa/metrix-tec2/wiki/Metrix)
 * [Models](https://github.com/felipevfa/metrix-tec2/wiki/Models)
 * [Utils](https://github.com/felipevfa/metrix-tec2/wiki/Utils)
 
